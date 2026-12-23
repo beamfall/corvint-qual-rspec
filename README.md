@@ -1,3 +1,7 @@
+> **Unaffiliated test copy.** This is a copy of [rubocop/rubocop](https://github.com/rubocop/rubocop) at commit `653809ce3e19674a1fa62f91ae24919f476983a6`,
+> kept by Beamfall only to test [Corvint](https://github.com/beamfall/corvint). Beamfall is not affiliated with or
+> endorsed by the project. Please use the original repository for code, issues and contributions.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/rubocop/rubocop/master/logo/rubo-logo-horizontal-white.png" alt="RuboCop Logo"/>
 </p>
